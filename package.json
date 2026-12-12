@@ -1,0 +1,8 @@
+{
+  "name": "rideau-canal-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {"@azure/cosmos": "^4.3.0", "express": "^4.21.2", "dotenv": "^16.4.7", "chart.js": "^4.4.8"}
+}
